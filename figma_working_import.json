@@ -1,0 +1,40 @@
+{
+  "document": {
+    "type": "FRAME",
+    "name": "Delivery Management Dashboard",
+    "x": 0,
+    "y": 0,
+    "width": 1440,
+    "height": 900,
+    "children": [
+      {
+        "type": "RECTANGLE",
+        "name": "Sidebar",
+        "x": 0,
+        "y": 0,
+        "width": 260,
+        "height": 900,
+        "fills": [
+          {
+            "type": "SOLID",
+            "color": {
+              "r": 0.55,
+              "g": 0,
+              "b": 0
+            }
+          }
+        ]
+      },
+      {
+        "type": "TEXT",
+        "name": "Header",
+        "x": 300,
+        "y": 40,
+        "characters": "Delivery Management",
+        "style": {
+          "fontSize": 28
+        }
+      }
+    ]
+  }
+}
